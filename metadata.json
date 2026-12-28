@@ -1,0 +1,6 @@
+{
+  "name": "Revival Guest House",
+  "description": "Accommodation, African dining, outdoor pool, jacuzzi, braai lounge, and event venue at 2 Kowie Street, Stilfontein near Klerksdorp, North West.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
